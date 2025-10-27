@@ -1,0 +1,47 @@
+{
+  "forward": {
+    "file": "forward.png",
+    "emojiName": "bot_forward",
+    "description": "Skip to the next episode"
+  },
+  "backward": {
+    "file": "backward.png",
+    "emojiName": "bot_backward",
+    "description": "Return to the previous episode"
+  },
+  "stop": {
+    "file": "stop.png",
+    "emojiName": "bot_stop",
+    "description": "Stop playback and clear the player"
+  },
+  "pause": {
+    "file": "pause.png",
+    "emojiName": "bot_pause",
+    "description": "Pause playback"
+  },
+  "info": {
+    "file": "info.png",
+    "emojiName": "bot_info",
+    "description": "Display details about the current episode"
+  },
+  "add": {
+    "file": "add.png",
+    "emojiName": "bot_add",
+    "description": "Add an episode to the queue"
+  },
+  "playlist": {
+    "file": "playlist.png",
+    "emojiName": "bot_playlist",
+    "description": "Open the playlist overview"
+  },
+  "position": {
+    "file": "position.png",
+    "emojiName": "bot_position",
+    "description": "Show the current playback position"
+  },
+  "volume": {
+    "file": "volume.png",
+    "emojiName": "bot_volume",
+    "description": "Adjust the playback volume"
+  }
+}

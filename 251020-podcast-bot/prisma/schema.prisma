@@ -1,0 +1,54 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Guild {
+  id             Int              @id @default(autoincrement())
+  guildId        String           @unique
+  playbackSpeed  Float            @default(1)
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+  history        PlaybackHistory[]
+  playlist       PlaylistItem[]
+}
+
+model Episode {
+  id               Int               @id @default(autoincrement())
+  externalId       String            @unique
+  title            String
+  description      String?
+  audioUrl         String
+  durationSeconds  Int?
+  podcastTitle     String?
+  podcastId        String?
+  imageUrl         String?
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  history          PlaybackHistory[]
+  playlistEntries  PlaylistItem[]
+}
+
+model PlaybackHistory {
+  id        Int      @id @default(autoincrement())
+  guild     Guild    @relation(fields: [guildId], references: [id])
+  guildId   Int
+  episode   Episode  @relation(fields: [episodeId], references: [id])
+  episodeId Int
+  playedAt  DateTime @default(now())
+}
+
+model PlaylistItem {
+  id        Int      @id @default(autoincrement())
+  guild     Guild    @relation(fields: [guildId], references: [id])
+  guildId   Int
+  episode   Episode  @relation(fields: [episodeId], references: [id])
+  episodeId Int
+  position  Int
+  addedBy   String?
+  addedAt   DateTime @default(now())
+}

@@ -1,0 +1,63 @@
+{
+  "forward": {
+    "id": "1430563046912168068",
+    "name": "bot_forward",
+    "hash": "19a46d5b7b8758b22dc51301095fb452f4ad98f7",
+    "file": "forward.png",
+    "description": "Skip to the next episode"
+  },
+  "backward": {
+    "id": "1430563048741015664",
+    "name": "bot_backward",
+    "hash": "767f9fb8893af0df15a6f3b6a19e7aa1289f423c",
+    "file": "backward.png",
+    "description": "Return to the previous episode"
+  },
+  "stop": {
+    "id": "1430563050708275240",
+    "name": "bot_stop",
+    "hash": "27fb7ba5224a6bcd96245fd0267d307b1d09663a",
+    "file": "stop.png",
+    "description": "Stop playback and clear the player"
+  },
+  "info": {
+    "id": "1430563052666749058",
+    "name": "bot_info",
+    "hash": "7aecca86bcb0d90565e59d0344d1e198e80d5d32",
+    "file": "info.png",
+    "description": "Display details about the current episode"
+  },
+  "add": {
+    "id": "1430563054357188683",
+    "name": "bot_add",
+    "hash": "156536387f79e7a988313c97285f8f93d0ad810a",
+    "file": "add.png",
+    "description": "Add an episode to the queue"
+  },
+  "playlist": {
+    "id": "1430563056093626399",
+    "name": "bot_playlist",
+    "hash": "f1e5f27e81dee2bce33c8295c586821c19635ba7",
+    "file": "playlist.png",
+    "description": "Open the playlist overview"
+  },
+  "position": {
+    "id": "1430563057498587168",
+    "name": "bot_position",
+    "hash": "95cfb530bbff73d8c642e12dfdb0fb3bc3daa42f",
+    "file": "position.png",
+    "description": "Show the current playback position"
+  },
+  "volume": {
+    "id": "1431465670704500746",
+    "name": "bot_volume",
+    "file": "volume.png",
+    "description": "Adjust the playback volume"
+  },
+  "pause": {
+    "id": "1431465668368404592",
+    "name": "bot_pause",
+    "file": "pause.png",
+    "description": "Pause playback"
+  }
+}
